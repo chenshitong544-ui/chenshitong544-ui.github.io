@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f1e8">
-  <meta name="description" content="陈诗彤的新媒体运营、AI 内容与视觉创作交互作品集。">
+  <meta name="description" content="陈诗彤，2027 届网络与新媒体专业学生。网易有道品牌营销实习、Yoda 小红书运营、双语内容与 AI 视频作品。">
   <title>陈诗彤｜新媒体 × AI 内容作品集</title>
   <style>
     :root {
@@ -296,12 +296,120 @@
       .lightbox-close { right: 12px; top: 12px; }
     }
 
+    .hero-line {line-height:1.1;letter-spacing:-.055em}
+    .hero h1 {font-size:clamp(50px,6.35vw,86px)}
+    .hero-accent,.section-kicker,.project-index {color:#c44938}
+    .hero .stat {padding-left:0;padding-right:4px}
+    .hero .stat span {font-size:13px}
+    .hero .stat strong {font-variant-numeric:tabular-nums}
+    .exp {padding-top:30px}
+    .exp-title,.exp-tail,.paper-head {display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .exp-title {align-items:flex-end}
+    .exp-title h2,.work h2,.fit-panel h2 {line-height:1.16;letter-spacing:-.045em}
+    .exp-title h2 span {font-size:.46em;font-weight:600;letter-spacing:-.03em;margin-left:20px}
+    .exp-role {font-size:16px;line-height:1.65;margin:0 0 4px;text-align:right;color:#4e514a}
+    .exp-role time {font-variant-numeric:tabular-nums}
+    .exp-tabs {display:none}
+    .exp.enhanced .exp-tabs {display:flex;gap:30px;margin:28px 0 20px;border-bottom:1px solid var(--line)}
+    .exp-tabs button {color:#64625f;background:none;padding:12px 0;font-size:16px;font-weight:680;cursor:pointer;border:0;border-bottom:3px solid transparent}
+    .exp-tabs button[aria-selected="true"] {color:var(--ink);border-bottom-color:var(--coral)}
+    .exp-tabs button:hover {color:#a73a2e}
+    .exp-case {display:grid;grid-template-columns:minmax(0,.89fr) minmax(0,1.11fr);margin-top:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 14px 36px rgba(50,48,33,.05);scroll-margin-top:160px}
+    .exp-case[hidden],.project[hidden] {display:none!important}
+    .exp-case:focus-visible,.exp-tabs button:focus-visible {outline:3px solid #225f96;outline-offset:4px}
+    .paper {min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:35px;padding:clamp(26px,3vw,44px);--accent:#993225;background:#ffb7a5}
+    .paper-head,.paper-foot,.overline {font-weight:720;letter-spacing:.05em;font-size:12px}
+    .paper-head {padding-bottom:14px;border-bottom:1px solid currentColor}
+    .paper-main h3 {font-size:clamp(44px,5vw,68px);line-height:1.08;margin:13px 0 26px;letter-spacing:-.045em;font-weight:900}
+    .paper em {font-style:normal;color:var(--accent)}
+    .checklist {display:flex;flex-wrap:wrap;gap:8px}
+    .checklist span {font-size:13px;font-weight:630;padding:6px 11px;background:rgba(255,255,255,.5);border-radius:9px}
+    .creators-paper {background:#badbd0;--accent:#225648}
+    .en-copy {font-family:Georgia,serif;max-width:22em;font-size:clamp(20px,2vw,29px);font-style:italic;margin:0;line-height:1.17}
+    .magic-paper {background:#262c29;color:#f6f1e8}
+    .paper-main .bigmath {font-size:clamp(62px,7.5vw,104px);line-height:1;color:var(--lime)}
+    .release-chart {display:grid;gap:8px}
+    .release-chart div {display:grid;grid-template-columns:5em repeat(7,minmax(0,1fr));gap:6px;align-items:center;font-size:12px}
+    .release-chart i {height:12px;border-radius:3px;background:var(--lime)}
+    .release-chart i:nth-last-child(-n+2){background:var(--pink)}
+    .editor-paper {background:#cedff5;--accent:#234778}
+    .exp-notes {align-self:center;min-width:0;padding:clamp(27px,3.6vw,52px);font-size:15px;line-height:1.8;color:#4b4b47}
+    .exp-notes h3 {font-size:clamp(25px,2.35vw,33px);line-height:1.35;text-wrap:pretty;margin:17px 0;color:var(--ink)}
+    .exp-notes p {margin:14px 0 0}
+    .exp-notes .exp-stat {margin:0;display:flex;gap:5px 14px;align-items:baseline;flex-wrap:wrap;font-size:23px;font-weight:800;color:#b23e2a;line-height:1.35;letter-spacing:-.04em}
+    .exp-stat span {font-size:14px;font-weight:630;color:#464740;letter-spacing:0}
+    .exp-notes .sample {margin-top:20px;border-left:3px solid var(--coral);padding-left:16px;color:var(--ink)}
+    .sample span {display:block;color:#64625f;font-size:12px;font-weight:680;margin-bottom:3px}
+    .exp-small,.exp-tail {font-size:13px;color:var(--muted)}
+    .exp-tail {line-height:1.7;margin-top:18px}
+    .exp-tail p {margin:0}
+    .exp-tail small {font-size:12px;flex-shrink:0}
+    .projects {grid-template-columns:repeat(12,minmax(0,1fr))}
+    .project.wide {grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+    .project.wide .project-media:has(.strip){min-height:auto;display:flex;align-items:center}
+    .project.wide .strip {min-width:0;width:100%;padding:55px 14px 22px;grid-auto-columns:minmax(140px,41%)}
+    .project-body,.project,.project-media {min-width:0}
+    .fit-panel h2 {font-size:clamp(34px,4.1vw,56px)}
+    @media(max-width:900px){
+      .project.wide,.exp-case {grid-template-columns:minmax(0,1fr)}
+      .paper {gap:26px}
+      .paper-main h3 {font-size:clamp(39px,7.5vw,60px)}
+      .hero h1 {font-size:clamp(44px,10.7vw,72px)}
+      .hero {gap:35px}
+      .exp-title {align-items:start}
+      .exp-tail {flex-direction:column;align-items:start;gap:6px}
+      .exp.enhanced .exp-tabs {gap:18px}
+      .exp-tabs button {font-size:14px}
+    }
+    @media(max-width:640px){
+      .nav-links .to-intern:not(.nav-resume) {display:block;font-size:13px;padding:9px 8px}
+      .nav-links {gap:3px}
+      .nav-wrap nav {gap:4px}
+      .brand {font-size:14px}
+      .nav-links .nav-resume {font-size:13px}
+      .portrait-wrap {width:min(65vw,285px)}
+      .portrait-card {aspect-ratio:1.08}
+      .hero {padding:34px 6px 32px;gap:30px}
+      .hero .eyebrow {font-size:10px;letter-spacing:.055em;margin-bottom:14px}
+      .hero h1 {font-size:clamp(37px,10vw,58px)}
+      .hero-intro {margin-top:16px;font-size:15px}
+      .hero-actions {margin-top:20px;gap:8px}
+      .hero-actions .button {font-size:13px;padding:0 9px;min-height:44px;gap:4px;flex:1 1 120px}
+      .hero .stat span {font-size:11px}
+      .hero-stats {gap:7px;margin-top:25px}
+      .exp {padding-top:16px}
+      .exp-title {flex-direction:column;gap:8px;padding:0 5px}
+      .exp-title h2 span {margin-left:12px}
+      .exp-role {font-size:13px;text-align:left}
+      .exp-role br {display:none}
+      .exp-role time {margin-left:12px}
+      .exp.enhanced .exp-tabs {margin:16px 0 12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;border:0}
+      .exp-tabs button {border-radius:10px;border:1px solid var(--line);padding:12px 3px;font-size:13px}
+      .exp-tabs button[aria-selected=true] {background:var(--ink);color:#fff;border-color:var(--ink)}
+      .exp-case {border-radius:21px;margin-top:0}
+      .exp-notes,.paper {padding:22px}
+      .paper-head,.paper-foot,.overline {font-size:11px}
+      .paper-head {padding-bottom:10px}
+      .paper {gap:20px}
+      .paper-main h3 {font-size:clamp(34px,9.75vw,50px);line-height:1.12;margin:10px 0 17px}
+      .paper-main .bigmath {font-size:63px}
+      .checklist {gap:5px}
+      .checklist span {font-size:11px;padding:5px 7px}
+      .release-chart div {grid-template-columns:4em repeat(7,minmax(0,1fr))}
+      .exp-notes {font-size:14px}
+      .exp-notes h3 {font-size:23px}
+      .exp-tail {margin:13px 4px 0}
+      .project.wide .strip {grid-auto-columns:58%}
+      .work .section-top {gap:14px}
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
   </style>
+  <noscript><style>.reveal{opacity:1;transform:none}.filters{display:none}</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
@@ -309,9 +417,10 @@
     <nav aria-label="主导航">
       <a class="brand" href="#top">CST<span class="brand-dot">.</span>PORTFOLIO</a>
       <div class="nav-links">
+        <a href="#experience" class="to-intern">实习案例</a>
         <a href="#work">代表项目</a>
         <a href="#fit">岗位匹配</a>
-        <a class="nav-resume" href="assets/resume.pdf" download>下载简历</a>
+        <a class="nav-resume" href="assets/resume.pdf?v=20261224" download="陈诗彤_新媒体与AI运营简历.pdf">下载简历</a>
       </div>
     </nav>
   </div>
@@ -321,20 +430,20 @@
       <div class="hero-copy reveal">
         <div class="eyebrow">New Media × AI Content · Guangzhou / Shenzhen</div>
         <h1>
-          <span class="hero-line">把创意变成</span>
-          <span class="hero-line hero-accent">可见的成果。</span>
+          <span class="hero-line">我是陈诗彤，</span>
+          <span class="hero-line hero-accent">做新媒体运营。</span>
         </h1>
         <p class="hero-intro">
-          你好，我是<strong>陈诗彤</strong>，网络与新媒体专业在读。擅长从选题、视觉与脚本出发，结合数据复盘和 AI 工具，把想法推进成<strong>能发布、能传播、能迭代</strong>的内容。
+          在<strong>网易有道</strong>，我负责海外达人营销工具 Yoda 的小红书内容，也做双语栏目、GEO 问答和 AI 视频分发。工作之外，我把自己的拼豆过程拍成教程，单篇最高浏览<strong>超过 27 万</strong>。
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#work">查看代表项目 <span class="arrow">↘</span></a>
-          <a class="button secondary" href="assets/resume.pdf" target="_blank" rel="noopener">打开完整简历 <span class="arrow">↗</span></a>
+          <a class="button primary" href="#experience">看有道实习案例 <span class="arrow">↘</span></a>
+          <a class="button secondary" href="assets/resume.pdf?v=20261224" target="_blank" rel="noopener">查看一页简历 <span class="arrow">↗</span></a>
         </div>
         <div class="hero-stats" aria-label="核心成果">
-          <div class="stat"><strong>27w+</strong><span>小红书单篇最高浏览</span></div>
-          <div class="stat"><strong>7k+</strong><span>单篇最高赞藏</span></div>
-          <div class="stat"><strong>2×</strong><span>大广赛省二等奖</span></div>
+          <div class="stat"><strong>9 篇</strong><span>Yoda 小红书笔记</span></div>
+          <div class="stat"><strong>12 篇</strong><span>网易智选 GEO 稿件</span></div>
+          <div class="stat"><strong>2 项</strong><span>大广赛省二等奖</span></div>
         </div>
       </div>
       <div class="portrait-wrap reveal">
@@ -342,7 +451,106 @@
         <div class="portrait-card">
           <img src="assets/profile.webp" alt="陈诗彤个人形象照" width="1254" height="1254">
         </div>
-        <div class="availability">正在寻找 2026 实习机会</div>
+        <div class="availability">2027 届 · 网络与新媒体</div>
+      </div>
+    </section>
+
+    <section id="experience" class="shell exp">
+      <div class="exp-title">
+        <div>
+          <p class="section-kicker">Internship &nbsp; / &nbsp; Youdao Ads</p>
+          <h2>网易有道<span>品牌营销组</span></h2>
+        </div>
+        <p class="exp-role">市场运营实习生<br><time>2026.09 — 2026.12</time>　广州</p>
+      </div>
+      <div class="exp-tabs" role="tablist" aria-label="实习案例">
+        <button type="button" id="tab-yoda" role="tab" aria-controls="yoda" aria-selected="true">Yoda 小红书</button>
+        <button type="button" id="tab-creators" role="tab" aria-controls="creators" aria-selected="false">双语红人馆</button>
+        <button type="button" id="tab-magic" role="tab" aria-controls="magic" aria-selected="false">有道魔盒</button>
+        <button type="button" id="tab-editor" role="tab" aria-controls="editor" aria-selected="false">GEO 与英文稿</button>
+      </div>
+      <div class="exp-case" id="yoda" role="tabpanel" aria-labelledby="tab-yoda" tabindex="0">
+        <div class="paper yoda-paper">
+          <div class="paper-head"><span>YODA &nbsp;/&nbsp; 海外达人营销</span><span>01</span></div>
+          <div class="paper-main">
+            <span class="overline">小红书选题示例</span>
+            <h3>假放了，<br>稿还没交。<br><em>怎么催？</em></h3>
+            <div class="checklist"><span>确认进度</span><span>说清截止时间</span><span>给出回复选项</span></div>
+          </div>
+          <div class="paper-foot">场景切入 &nbsp; / &nbsp; 文案示例 &nbsp; / &nbsp; 操作演示</div>
+        </div>
+        <div class="exp-notes">
+          <p class="exp-stat">9 篇笔记 <span>账号运营与复盘</span></p>
+          <h3>海外营销人会在什么时候打开这个工具？</h3>
+          <p>我负责达人营销工具 Yoda 的小红书内容。准备介绍批量邀约时，我先试了一遍名单导入、重复项处理、英文邮件生成和发送预览，再把操作拆成读者能跟着做的图文。</p>
+          <p>写催稿选题时，我从假期还得跟进交付的场景切入。读者能先带走一句有用的话，再决定要不要试用工具。</p>
+          <p class="sample"><span>邀约跟进示例</span>周五要锁定初版。你方便在周四下午前发预览吗？如果还在等素材，告诉我缺哪一项，我今天补上。</p>
+          <p class="exp-small">我还搭建了选题与数据工作台，按栏目记录阅读、收藏和分享，把读者反馈带回下一轮选题。</p>
+        </div>
+      </div>
+      <div class="exp-case" id="creators" role="tabpanel" aria-labelledby="tab-creators" tabindex="0">
+        <div class="paper creators-paper">
+          <div class="paper-head"><span>CREATOR SPOTLIGHT &nbsp;/&nbsp; 红人馆</span><span>02</span></div>
+          <div class="paper-main">
+            <span class="overline">双语标题改写</span>
+            <h3>一把伞，<br>能打出一场<br><em>好戏吗？</em></h3>
+            <p class="en-copy" lang="en">What makes an umbrella fight worth replaying?</p>
+          </div>
+          <div class="paper-foot">达人观察 &nbsp; / &nbsp; 武术拆解 &nbsp; / &nbsp; 游戏内容</div>
+        </div>
+        <div class="exp-notes">
+          <p class="exp-stat">3 期栏目 <span>12 份中英文图文与视频</span></p>
+          <h3>怎么让品牌方一眼看懂，达人适合讲什么？</h3>
+          <p>介绍一位武术创作者时，我选了游戏里用伞交手的片段。中文标题留一点江湖味，英文标题从观众为什么会反复回放这个动作切入。</p>
+          <p>换成 3D 打印创作者，我就把参考图、建模过程和打印成品摆在一起。品牌方能从中看到，自己的工具适合在哪一步出现。</p>
+          <p class="sample"><span>我的交付</span>每期制作中文图文、英文图文和两种语言的视频。先在 Canva 排版，再用剪映处理节奏，并为微信视频号、LinkedIn 和 X 等渠道改写文案。</p>
+        </div>
+      </div>
+      <div class="exp-case" id="magic" role="tabpanel" aria-labelledby="tab-magic" tabindex="0">
+        <div class="paper magic-paper">
+          <div class="paper-head"><span>IMAGICBOX &nbsp;/&nbsp; 有道魔盒</span><span>03</span></div>
+          <div class="paper-main">
+            <span class="overline">5 期作品精选 + 2 集 AI 短剧</span>
+            <h3 class="bigmath">7 × 5</h3>
+            <div class="release-chart" role="img" aria-label="每个平台发布五期精选和两集短剧，共三十五条记录">
+              <div><span>视频号</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div><span>小红书</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div><span>抖音</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div><span>B 站</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div><span>站酷</span><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="paper-foot">每格代表一条分发记录</div>
+        </div>
+        <div class="exp-notes">
+          <p class="exp-stat">35 次分发 <span>7 条内容，5 个平台</span></p>
+          <h3>同一集短剧，发到五个平台要改什么？</h3>
+          <p>我负责 AIGC 作品精选和 AI 短剧的剪辑适配与账号分发。精选内容要让人迅速看出创意，连续剧情还要让中途点进来的观众看懂人物关系。</p>
+          <p>剪辑时先看对白和字幕是否对得上，再检查封面、标题、素材授权和各平台分类。发布后按“内容 × 平台”登记回链，方便核对漏发和重复发布。</p>
+          <p class="sample"><span>发布前的两个检查</span>关掉声音看一遍，确认观众读得完字幕。再把封面缩到手机信息流的尺寸，看主体和集数还能不能认清。</p>
+        </div>
+      </div>
+      <div class="exp-case" id="editor" role="tabpanel" aria-labelledby="tab-editor" tabindex="0">
+        <div class="paper editor-paper">
+          <div class="paper-head"><span>GEO &nbsp;/&nbsp; 广告主问答</span><span>04</span></div>
+          <div class="paper-main">
+            <span class="overline">把投放问题写成排查步骤</span>
+            <h3>有点击，<br>为什么没人<br><em>来咨询？</em></h3>
+            <div class="checklist"><span>页面能打开吗</span><span>能发出吗</span><span>有人收到吗</span></div>
+          </div>
+          <div class="paper-foot">问题 &nbsp; / &nbsp; 判断 &nbsp; / &nbsp; 下一步</div>
+        </div>
+        <div class="exp-notes">
+          <p class="exp-stat">12 篇 GEO 稿件 <span>40+ 篇英文稿编译与校对</span></p>
+          <h3>广告主提了一个具体问题，第一段就该给答案。</h3>
+          <p>为网易智选写生成式引擎优化（GEO）问答时，我把平台选择、预算分配和转化排查拆成不同问题，再按读者能执行的顺序写作。</p>
+          <p class="sample"><span>开头示例</span>先用手机点一次自己的广告，提交一条测试咨询，再请负责接收的人查记录。找出消息消失在哪一步，才能决定先修页面，还是改素材。</p>
+          <p>我还参与官网和公众号英文稿的编译与校对，核对产品译名、数字单位和配图位置，并将行业获奖案例整理为公众号推文。</p>
+        </div>
+      </div>
+      <div class="exp-tail">
+        <p>同期参与品牌安全调研、两场活动拍摄与产品片策划，拆解 5 支参考片，整理 60 秒分镜方案。</p>
+        <small>版面与文案均为个人复盘示例</small>
       </div>
     </section>
 
@@ -351,9 +559,9 @@
         <div class="section-top reveal">
           <div>
             <p class="section-kicker">Selected work · 01—06</p>
-            <h2>代表项目，不只展示成品。</h2>
+            <h2>个人项目与创作</h2>
           </div>
-          <p class="section-note">每个案例都标出我的具体职责、能力与成果。点击图片可放大，按方向筛选可以快速查看与岗位最相关的内容。</p>
+          <p class="section-note">从手工教程、数据新闻到品牌动画，按方向浏览。点击图片可以放大查看。</p>
         </div>
 
         <div class="filters reveal" role="group" aria-label="项目筛选">
@@ -378,11 +586,11 @@
             <div class="project-body">
               <span class="project-index">PROJECT 01</span>
               <h3>小红书「拼豆手工」个人账号运营</h3>
-              <p class="project-summary">独立完成热点追踪、选题策划、拍摄、图文制作、标题与封面测试，并根据互动与流量表现持续迭代内容。把小众手工兴趣做成有情绪、有教程价值、也有传播钩子的系列表达。</p>
+              <p class="project-summary">从自己做拼豆的过程里选题，我独立拍摄、写教程、做封面。作品展示让读者看到成品，教程把容易出错的步骤单独讲清楚。再对照评论、收藏与浏览表现，调整下一篇的标题和画面。</p>
               <div class="metrics">
-                <span class="metric"><strong>1.2k+</strong>粉丝</span>
-                <span class="metric"><strong>27w+</strong>最高浏览</span>
-                <span class="metric"><strong>7k+</strong>最高赞藏</span>
+                <span class="metric"><strong>1,200+</strong>粉丝</span>
+                <span class="metric"><strong>27万+</strong>最高浏览</span>
+                <span class="metric"><strong>7,000+</strong>最高赞藏</span>
                 <span class="metric"><strong>20+</strong>内容作品</span>
               </div>
               <div class="tags"><span class="tag">选题策划</span><span class="tag">图文运营</span><span class="tag">短视频拍摄</span><span class="tag">封面优化</span><span class="tag">数据复盘</span></div>
@@ -521,32 +729,32 @@
       <div class="shell">
         <div class="fit-panel reveal">
           <p class="section-kicker">Role fit · Guangzhou / Shenzhen</p>
-          <h2>我能快速进入内容生产，也愿意把每次发布做成下一次增长的依据。</h2>
+          <h2>我想继续做的三个方向</h2>
           <div class="role-grid">
             <article class="role">
               <span class="role-num">01 · FIRST CHOICE</span>
               <h3>新媒体运营</h3>
-              <p>能独立覆盖选题、文案、拍摄、封面、发布与复盘，熟悉小红书内容表达。</p>
+              <p>运营过个人兴趣账号和企业产品账号，能从评论里找选题，完成图文、视频制作与效果复盘。</p>
             </article>
             <article class="role">
               <span class="role-num">02 · STRONG FIT</span>
               <h3>AI 运营</h3>
-              <p>擅长把 AI 当作协作工具，用于内容策划、原型搭建、视觉生成与效率优化。</p>
+              <p>先用真实任务测试产品，再把操作步骤转成教程、招募内容和用户反馈记录。</p>
             </article>
             <article class="role">
               <span class="role-num">03 · CREATIVE FIT</span>
               <h3>AI 视频 / 内容创作</h3>
-              <p>具备脚本、分镜、画面设计和剪辑基础，能从创意概念推进到成片表达。</p>
+              <p>从品牌卖点出发写脚本、画分镜、做剪辑。可画动漫广告获大广赛广东赛区二等奖。</p>
             </article>
           </div>
           <div class="contact-line">
             <div class="contact-copy">
               <strong>陈诗彤 · 2027 届</strong>
-              <p>网络与新媒体专业｜CET-4｜广州 / 深圳实习</p>
+              <p>广东外语外贸大学南国商学院 · 网络与新媒体 · 广州 / 深圳</p>
             </div>
             <div class="contact-actions">
               <a class="button" href="mailto:2390554279@qq.com">2390554279@qq.com</a>
-              <a class="button primary" href="assets/resume.pdf" download>下载 PDF 简历</a>
+              <a class="button primary" href="assets/resume.pdf?v=20261224" download="陈诗彤_新媒体与AI运营简历.pdf">下载 PDF 简历</a>
             </div>
           </div>
         </div>
@@ -555,7 +763,7 @@
   </main>
 
   <footer>
-    <span>© 2026 陈诗彤 · Portfolio MVP</span>
+    <span>© 2026 陈诗彤 · Leona Chen</span>
     <span>内容策划 · 新媒体运营 · AI 创作</span>
   </footer>
 
@@ -566,11 +774,39 @@
   </div>
 
   <script>
+    const experience = document.getElementById('experience');
+    const caseTabs = Array.from(experience.querySelectorAll('[role=tab]'));
+    function selectCase(tab, focus = false) {
+      caseTabs.forEach((item) => {
+        const selected = tab === item;
+        item.setAttribute('aria-selected',String(selected));
+        item.tabIndex = selected ? 0 : -1;
+        document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+      });
+      if (focus) tab.focus({preventScroll:true});
+    }
+    caseTabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => selectCase(tab));
+      tab.addEventListener('keydown', (event) => {
+        const next = {ArrowRight:i+1, ArrowDown:i+1, ArrowLeft:i-1, ArrowUp:i-1, Home:0, End:caseTabs.length-1}[event.key];
+        if (typeof next !== 'number') return;
+        event.preventDefault();
+        selectCase(caseTabs[(next + caseTabs.length) % caseTabs.length], true);
+      });
+    });
+    const caseForHash = () => caseTabs.find(tab => tab.getAttribute('aria-controls')===location.hash.slice(1));
+    selectCase(caseForHash() || caseTabs[0]);
+    experience.classList.add('enhanced');
+    window.addEventListener('hashchange', () => {
+      const tab = caseForHash();
+      if (tab) { selectCase(tab); experience.scrollIntoView({block:'start'}); }
+    });
     const filters = document.querySelectorAll('.filter');
     const projects = document.querySelectorAll('.project');
     filters.forEach((button) => {
+      button.setAttribute('aria-pressed',String(button.classList.contains('active')));
       button.addEventListener('click', () => {
-        filters.forEach((item) => item.classList.remove('active'));
+        filters.forEach((item) => {item.classList.remove('active'); item.setAttribute('aria-pressed',String(item===button));});
         button.classList.add('active');
         const wanted = button.dataset.filter;
         projects.forEach((project) => {
@@ -613,7 +849,7 @@
 
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } });
-    }, { threshold: .12 });
+    }, { threshold: .025 });
     document.querySelectorAll('.reveal').forEach((item) => revealObserver.observe(item));
 
     const navItems = [...document.querySelectorAll('.nav-links a[href^="#"]')];
